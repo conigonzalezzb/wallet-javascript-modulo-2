@@ -1,0 +1,59 @@
+/* =========================
+   Estilos generales Alke Wallet
+   ========================= */
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f6f8;
+}
+
+/* Títulos */
+h2, h3, h5 {
+    color: #1f2933;
+    font-weight: 600;
+}
+
+/* Card principal */
+.card {
+    border-radius: 12px;
+}
+
+/* Botones */
+.btn {
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+/* Saldo */
+#saldo {
+    color: #0d6efd;
+    font-weight: bold;
+}
+
+/* Inputs */
+.form-control {
+    border-radius: 8px;
+}
+
+/* Links */
+a {
+    text-decoration: none;
+}
+
+/* Lista de transacciones */
+.list-group-item {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+}
+
+/* Responsive ajustes */
+@media (max-width: 576px) {
+    h2 {
+        font-size: 1.5rem;
+    }
+
+    h3 {
+        font-size: 1.3rem;
+    }
+}
